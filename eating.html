@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Food Website</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #fff3e0;
+}
+
+header {
+    background-color: #ff5722;
+    color: white;
+    padding: 20px;
+}
+
+img {
+    width: 300px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<header contenteditable="true">
+    🍕 My Food Website (Click to Edit)
+</header>
+
+<h2 contenteditable="true">
+    Welcome! Click here to change text
+</h2>
+
+<img id="foodImage" src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+
+<br>
+
+<button onclick="changeImage()">Change Image</button>
+
+<script>
+function changeImage() {
+    let url = prompt("Paste your image URL here:");
+    if(url) {
+        document.getElementById("foodImage").src = url;
+    }
+}
+</script>
+
+</body>
+</html>
